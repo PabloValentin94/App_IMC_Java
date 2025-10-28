@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">App_IMC</string>
+
+    <string name="titulo_main">IMC</string>
+    <string name="label_medida_peso">Peso (KG):</string>
+    <string name="label_medida_altura">Altura (M):</string>
+    <string name="label_botao_enviar_dados">Enviar</string>
+
+    <string name="label_dados">Dados:</string>
+    <string name="label_tabela">Tabela:</string>
+    <string name="label_classificacao">Classificação:</string>
+    <string name="label_recomendacao">Recomendação:</string>
+    <string name="label_botao_voltar">Voltar</string>
+</resources>

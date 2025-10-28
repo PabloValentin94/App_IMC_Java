@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="com_risco_saude">#FFFF0000</color>
+    <color name="sem_risco_saude">#FF00FF00</color>
+
+    <color name="abaixo_peso">#FFE91C1D</color>
+    <color name="peso_ideal">#FFB7CD26</color>
+    <color name="sobrepeso">#FFF3B703</color>
+    <color name="obesidade_grau_I">#FFF39206</color>
+    <color name="obesidade_grau_II">#FFEC581D</color>
+    <color name="obesidade_grau_III">#FFC6181C</color>
+</resources>
